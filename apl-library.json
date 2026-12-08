@@ -1,0 +1,20 @@
+{
+  "name": "pyproject_parser",
+  "package": "pyproject-parser",
+  "version": "1.0.0",
+  "title": "مكتبة pyproject_parser — مكتبة pyproject_parser للغة APL للغة APL",
+  "description": "مكتبة pyproject_parser للغة APL. كلمات عربية للغة APL تلف حزمة pyproject_parser.",
+  "entry": "pyproject_parser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyproject-parser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyproject_parser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyproject_parser"
+}
