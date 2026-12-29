@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة pyproject_parser للغة APL
 
 مكتبة pyproject_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyproject_parser`.
